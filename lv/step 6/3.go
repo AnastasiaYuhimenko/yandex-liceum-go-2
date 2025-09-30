@@ -64,7 +64,7 @@ func BestStudents(names []string) (string, error) {
 				result = append(result, k)
 			}
 		}
-		return strings.Join(result, ", "), nil
+		return strings.Join(result, ","), nil
 	}
 
 	return "", nil
